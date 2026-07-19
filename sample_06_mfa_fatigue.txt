@@ -1,0 +1,10 @@
+From: "IT Security" <it-security@company.com>
+Subject: Multiple Sign-In Approval Requests
+
+Hi,
+
+We noticed you have several pending authenticator push notifications.
+Please approve the sign-in request so we can complete verification.
+Approve, Approve, Approve as prompted on your device.
+
+IT Security Team

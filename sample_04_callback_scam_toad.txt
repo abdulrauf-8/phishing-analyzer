@@ -1,0 +1,13 @@
+From: "Microsoft Billing" <billing@microsoft-subscription-renewal.com>
+Subject: Payment Overdue - Subscription Renewal Notice
+
+Dear valued customer,
+
+Your Microsoft subscription payment of $190.60 has failed. To cancel this
+charge immediately and avoid further billing, please call our support line:
+
+1-800-555-0199
+
+This is time sensitive. Please call within 24 hours.
+
+Microsoft Billing Department

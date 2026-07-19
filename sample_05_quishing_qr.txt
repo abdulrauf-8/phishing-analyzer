@@ -1,0 +1,11 @@
+From: "Google Account Recovery" <no-reply@accounts-google-secure-login.com>
+Subject: Action Required: Scan to Unlock Your Account
+
+Dear user,
+
+Your Google account has unusual activity and will be locked. Scan the QR
+code attached to this PDF to confirm your identity and prevent lockout.
+
+Attachment: Scan_To_Unlock.iso
+
+Google Account Team
